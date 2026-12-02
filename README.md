@@ -16,10 +16,10 @@ I'm currently a .NET Developer intern at PT Mitra Integrasi Informatika. I build
 
 | Role | Organization | Period |
 | --- | --- | --- |
-| .NET Developer Intern | PT Mitra Integrasi Informatika | [start] – Present |
-| Data Analyst | Career Development Center, Universitas Andalas | Sep 2024 – [end] |
+| .NET Developer Intern | PT Mitra Integrasi Informatika | Sep 2026 – Present |
+| Data Analyst | Career Development Center, Universitas Andalas | Sep 2024 – Aug 2026 |
 | Coordinator, Programming Division | UKM Neo Telemetri, Universitas Andalas | Feb 2025 – Dec 2025 |
-| Assistant Coordinator | Data Engineering & Business Intelligence Lab, Universitas Andalas | Aug 2024 – [end] |
+| Assistant Coordinator | Data Engineering & Business Intelligence Lab, Universitas Andalas | Feb 2025 – Feb 2026 |
 
 - **CDC:** ETL, data cleaning, and Power BI reporting for about 12,000 alumni records (Tracer Study).
 - **Lab:** coordinated 13 assistants and supported a Business Intelligence training for 32 participants.
